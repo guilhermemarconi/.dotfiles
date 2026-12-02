@@ -84,11 +84,6 @@
     {
       "actions": [
         {
-          "key": "d",
-          "type": "application",
-          "value": "/Applications/Discord.app"
-        },
-        {
           "key": "t",
           "type": "application",
           "value": "/Applications/Telegram Lite.app"
