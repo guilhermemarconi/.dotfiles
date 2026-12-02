@@ -13,3 +13,4 @@
 .config/karabiner/automatic_backups
 /zshrc/.zshrc.bak
 .config/varlock
+.config/menus
