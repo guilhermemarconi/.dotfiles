@@ -33,11 +33,6 @@
           "value": "/Applications/Obsidian.app"
         },
         {
-          "key": "s",
-          "type": "application",
-          "value": "/Applications/Steam.app"
-        },
-        {
           "key": "v",
           "type": "application",
           "value": "/Applications/CapCut.app"
@@ -51,20 +46,9 @@
     {
       "actions": [
         {
-          "key": "c",
-          "type": "application",
-          "value": "/Applications/Cursor.app"
-        },
-        {
           "key": "t",
           "type": "application",
           "value": "/Applications/Ghostty.app"
-        },
-        {
-          "key": "T",
-          "label": "T3 Code",
-          "type": "application",
-          "value": "/Applications/T3 Code (Beta).app"
         }
       ],
       "iconPath": "keyboard",
